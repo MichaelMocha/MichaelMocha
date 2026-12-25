@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hello world, I'm MichaelMocha
 
-<!--
-**MichaelMocha/MichaelMocha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer · Open to collaborations
 
-Here are some ideas to get you started:
+> Hey there. Software engineer, C++ enjoyer. Into podcasts. Learning Romanian. 🧠
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Daily drivers
+
+- R
+- Python
+- TypeScript, React & Node.js
+- Java & Kotlin
+- Swift
+- Go & PostgreSQL
+- PHP
+
+### Curious about
+
+- APIs
+- web performance
+- testing
+
+### Off the clock
+
+- ⚡ I learned Git before I learned HTML.
+
+### Beyond code
+
+- Enjoys indie games
+- Happiest with a coffee and a blank page
